@@ -8,7 +8,7 @@ This site complements the paper
 [Leon Sievers](https://scholar.google.com/citations?user=y-MzVoUAAAA) and 
 [Berthold Bäuml](https://scholar.google.com/citations?user=fjvpDsEAAAAJ) presented at the 
 _2026 IEEE-RAS International Conference on Humanoid Robots_ in 
-San Jose, CA, USA.
+Santa Clara, CA, USA.
 
 
 <p align="center">
