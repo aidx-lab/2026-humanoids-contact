@@ -4,7 +4,7 @@ title:
 ---
 
 This site complements the paper 
-[**Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints**]() by
+[**Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints**](https://arxiv.org/abs/2612.06487) by
 [Leon Sievers](https://scholar.google.com/citations?user=y-MzVoUAAAA) and 
 [Berthold Bäuml](https://scholar.google.com/citations?user=fjvpDsEAAAAJ) presented at the 
 _2026 IEEE-RAS International Conference on Humanoid Robots_ in 
