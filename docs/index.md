@@ -58,4 +58,4 @@ Cite this paper as:
         booktitle = {IEEE-RAS International Conference on Humanoid Robots (Humanoids)},
         year = {2026}}
 
-[arxiv](https://arxiv.org/abs/2311.03957)
+[arxiv](https://arxiv.org/abs/2612.06487)
